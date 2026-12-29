@@ -5,5 +5,5 @@ metadata:
   namespace: production
 rules:
   - apiGroups: [""]
-    resources: ["services", "pods", "secrets"]
+    resources: ["services"]
     verbs: ["get", "list"]
