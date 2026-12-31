@@ -1,0 +1,11 @@
+# online boutique shop settings, read by the team's tools and dashboards.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: shop-settings
+data:
+  CART_TIMEOUT: "5s"
+  CHECKOUT_RETRIES: "3"
+  PAYMENT_TIMEOUT: "10s"
+  FREE_SHIPPING_THRESHOLD: "50"
+  RECOMMENDATIONS_LIMIT: "5"
