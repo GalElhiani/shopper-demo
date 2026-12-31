@@ -43,7 +43,7 @@ spec:
             memory: 64Mi
           limits:
             cpu: 300m
-            memory: 128Mi
+            memory: 2560Mi
         readinessProbe:
           initialDelaySeconds: 15
           grpc:
